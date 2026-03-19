@@ -17,6 +17,7 @@ set(${PROJECT_NAME}_VERSION_MAJOR 03)
 set(${PROJECT_NAME}_VERSION_MINOR 01)
 set(${PROJECT_NAME}_VERSION_PATCH 08)
 set(${PROJECT_NAME}_VERSION "${${PROJECT_NAME}_VERSION_MAJOR}.${${PROJECT_NAME}_VERSION_MINOR}.${${PROJECT_NAME}_VERSION_PATCH}")
+set(CMAKE_MODULE_PATH "/opt/spack/opt/spack/linux-almalinux9-x86_64/gcc-11.5.0/pandorapfa-4.11.2-3eayvdubji4xb4rrylket45ckledk7k3/cmakemodules")
 
 #-------------------------------------------------------------------------------------------------------------------------------------------
 # Dependencies
